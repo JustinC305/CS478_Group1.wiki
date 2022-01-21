@@ -1,5 +1,7 @@
 1/21/2022
 
+Duration: 60 Minutes
+
 Absent: None
 
 What we've done: Created GitHub page
