@@ -26,7 +26,7 @@ What we're going to work on: Finalize concept for Team Proposal
 
 # 2/7/2022
 
-Duration: 
+Duration: 20 Minutes
 
 What we've done: Team Written Proposal/Initial Project Idea
 
