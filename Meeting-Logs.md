@@ -22,3 +22,16 @@ What we've done: Signed and submitted Team Contract
 What we're working on now: Ideas for Team Proposal
 
 What we're going to work on: Finalize concept for Team Proposal
+
+
+# 2/7/2022
+
+Duration: 
+
+What we've done: Team Written Proposal/Initial Project Idea
+
+What we're working on: Team Proposal Presentation PowerPoint
+
+What we're going to be working on: Development Environment Setup
+
+During this meeting, we created a PowerPoint for our presentation on Thursday, and divided up the roles that each team member is going to work on.
