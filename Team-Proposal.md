@@ -15,7 +15,7 @@ The objective of the emotion based movie recommendation system is to provide ada
 # How do you plan to test it?
 We plan to test the project by having other individuals use the web/application other than us. We will have it tested on both small, medium, and large screens.
 
-# Feasibilty
+# Feasibility
 The risks inherent to the program itself is having to ensure that the links work  accordingly when movies are recommended, so users can click on them, as well as not checking for errors within the code that will cause the program to fail.
 Team-related risks include miscommunication among the team, a failure to practice proper time management, or disagreement on project direction, just to name a few.
 Proper communication/time management
