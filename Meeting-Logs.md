@@ -35,3 +35,12 @@ What we're working on: Team Proposal Presentation PowerPoint
 What we're going to be working on: Development Environment Setup
 
 During this meeting, we created a PowerPoint for our presentation on Thursday, and divided up the roles that each team member is going to work on.
+
+# 2/10/2022
+Duration: 45 Minutes
+
+What we've done: Project Proposal Presentation PowerPoint
+
+What we're working on: Team Presentation Rehearsal
+
+What we're going to be working on: User Stories
