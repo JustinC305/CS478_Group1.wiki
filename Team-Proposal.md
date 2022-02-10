@@ -6,7 +6,7 @@ Yes and no. There is not an existing product at the moment, but we have done som
 # Purpose
 What makes our project special is that we will include options for the users to select to help determine what mood they’re in. For instance, if the user is emotionally sad and selects sad as an option the website/application will redirect them to a category within the library/list that’ll recommend movies which are emotionally sad. However, if the user is sad and prefers to watch a happy movie instead, some options will also be added to accommodate the opposite emotion. In addition, the project will include an add to favorites list for those users who want to save their movies and a login account.
 
-#Tools and Techniques
+# Tools and Techniques
 The platform that we plan to use to create this website/application is visual basic. 
 Programming languages that will be used are C# and html. Which will include libraries such as bootstrap and jquery.
 The techniques we plan to use to create the application is Java.
