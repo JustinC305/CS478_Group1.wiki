@@ -3,7 +3,7 @@ For our team proposal we decided to create a website that recommends a movie bas
 Is there an existing product with similar functionalities on the market? 
 Yes and no. There is not an existing product at the moment, but we have done some research to see if there was a product out there with similar functionalities on the market. However, based on research there are a few projects on the web that are being worked on to create an EMOTION based RECOMMENDATION SYSTEM.
 
-#Purpose
+# Purpose
 What makes our project special is that we will include options for the users to select to help determine what mood they’re in. For instance, if the user is emotionally sad and selects sad as an option the website/application will redirect them to a category within the library/list that’ll recommend movies which are emotionally sad. However, if the user is sad and prefers to watch a happy movie instead, some options will also be added to accommodate the opposite emotion. In addition, the project will include an add to favorites list for those users who want to save their movies and a login account.
 
 #Tools and Techniques
