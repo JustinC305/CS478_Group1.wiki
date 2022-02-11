@@ -25,7 +25,7 @@ Units (Story Points): 5
 As a customer, I would want the links to display the
 correct movie that, is shown on the website.
 
-Title: Search BAr
+Title: Search Bar
 Priority: 1
 Units (Story Points): 10
 As a customer, I would want the homepage to be interactive,
