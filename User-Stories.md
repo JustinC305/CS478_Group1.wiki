@@ -1,4 +1,4 @@
-Title: Homepage
+Title: Home page
 Priority: 1
 Units (Story Points): 10
 As a customer, I would want the homepage to be interactive,
@@ -24,4 +24,29 @@ Priority: 4
 Units (Story Points): 5
 As a customer, I would want the links to display the
 correct movie that, is shown on the website.
+
+Title: Search BAr
+Priority: 1
+Units (Story Points): 10
+As a customer, I would want the homepage to be interactive,
+and professional, so that users can explore and use the full capabilities of it.
+
+Title: Preference
+Priority: 1
+Units (Story Points): 10
+As a customer, I would want the homepage to be interactive,
+and professional, so that users can explore and use the full capabilities of it.
+
+Title: Website Design
+Priority: 1
+Units (Story Points): 10
+As a customer, I would want the homepage to be interactive,
+and professional, so that users can explore and use the full capabilities of it.
+
+Title: About Us Page
+Priority: 1
+Units (Story Points): 10
+As a customer, I would want the homepage to be interactive,
+and professional, so that users can explore and use the full capabilities of it.
+
 
