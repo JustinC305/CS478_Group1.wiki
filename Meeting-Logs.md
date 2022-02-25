@@ -28,6 +28,8 @@ What we're going to work on: Finalize concept for Team Proposal
 
 Duration: 20 Minutes
 
+Absent: None
+
 What we've done: Team Written Proposal/Initial Project Idea
 
 What we're working on: Team Proposal Presentation PowerPoint
@@ -39,8 +41,23 @@ During this meeting, we created a PowerPoint for our presentation on Thursday, a
 # 2/10/2022
 Duration: 45 Minutes
 
+Absent: None
+
 What we've done: Project Proposal Presentation PowerPoint
 
 What we're working on: Team Presentation Rehearsal
 
 What we're going to be working on: User Stories
+
+# 2/25/2022
+Duration: 25 Minutes
+
+Absent: Preet
+
+Note: Original project idea discarded. Focus changed from Emotion-Based Movie Recommendation Website to Unfair Platformer.
+
+What we've done: Updated User Stories to reflect new project focus.
+
+What we're working on: UML Design Documentation
+
+What we're going to be working on: Updating Written Proposal and learning Unity game engine.
