@@ -61,3 +61,10 @@ What we've done: Updated User Stories to reflect new project focus.
 What we're working on: UML Design Documentation
 
 What we're going to be working on: Updating Written Proposal and learning Unity game engine.
+
+# 3/11/2022
+What we've done: Preet and Earl have gotten Unity to successfully load a project. Justin is experiencing problems
+
+What we're working on: Seeing what can be done through Unity Editor vs Visual Studio
+
+WHat we're going to be working on: Front-end visual design of levels and environment
