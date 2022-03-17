@@ -63,8 +63,23 @@ What we're working on: UML Design Documentation
 What we're going to be working on: Updating Written Proposal and learning Unity game engine.
 
 # 3/11/2022
+Duration: 15 minutes
+
+Absent: None
+
 What we've done: Preet and Earl have gotten Unity to successfully load a project. Justin is experiencing problems
 
 What we're working on: Seeing what can be done through Unity Editor vs Visual Studio
 
-WHat we're going to be working on: Front-end visual design of levels and environment
+What we're going to be working on: Front-end visual design of levels and environment
+
+# 3/17/2022
+Duration: 30 minutes
+
+Absent: None
+
+What we've done: All group members have Unity configured successfuly now
+
+What we're working on: Seeing what can be edited through Unity's program itself, vs what can only be done through code.
+
+What we're going to be working on: Establishing a general design of the levels from the pre-made assets.
