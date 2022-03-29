@@ -84,7 +84,7 @@ What we're working on: Seeing what can be edited through Unity's program itself,
 
 What we're going to be working on: Establishing a general design of the levels from the pre-made assets.
 
-#3/29/2022
+# 3/29/2022
 Duration: 10 minutes
 
 Absent: Preet
