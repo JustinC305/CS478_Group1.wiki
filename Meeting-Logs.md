@@ -83,3 +83,10 @@ What we've done: All group members have Unity configured successfuly now
 What we're working on: Seeing what can be edited through Unity's program itself, vs what can only be done through code.
 
 What we're going to be working on: Establishing a general design of the levels from the pre-made assets.
+
+#3/29/2022
+Duration: 10 minutes
+
+Absent: Preet
+
+No progress made. Unity collaboration feature is not working, we're unable to properly synchronize our projects, and pushes to Github consist of too many files to be efficient.
