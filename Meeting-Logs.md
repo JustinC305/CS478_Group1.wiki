@@ -90,3 +90,10 @@ Duration: 10 minutes
 Absent: Preet
 
 No progress made. Unity collaboration feature is not working, we're unable to properly synchronize our projects, and pushes to Github consist of too many files to be efficient.
+
+# 4/12/2022
+Duration: 30 minutes
+
+Absent: Preet
+
+Working out GitHub synchronization. Having difficulties pushing the correct files to the GitHub. Earl appears to have the files on his device, but has not pushed enough of them to the repository for us to have a functional project on our ends.
