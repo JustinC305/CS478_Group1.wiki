@@ -97,3 +97,12 @@ Duration: 30 minutes
 Absent: Preet
 
 Working out GitHub synchronization. Having difficulties pushing the correct files to the GitHub. Earl appears to have the files on his device, but has not pushed enough of them to the repository for us to have a functional project on our ends.
+
+# 4/25/2022
+Duration: 30 minutes
+
+Absent: Preet
+
+Since last meeting, Earl has not been able to get his Editor to function. He's pushed his code to the repository, and it's working on Justin's end. But Preet's Unity Editor is mentioning him missing files.
+
+We're going to attempt to synchronize by Wednesday, but if not, we'll each show what we've worked on separately.
